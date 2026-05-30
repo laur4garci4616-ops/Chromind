@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienestar y Salud Mental - CHROMIND</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo" onclick="location.href='index.html'" style="cursor:pointer;">CHROMIND</div>
+        <nav class="nav-links">
+            <a href="index.html">Inicio</a>
+            <a href="inspiracion.html">Inspiración</a>
+            <a href="consejos.html">Consejos</a>
+            <a href="bienestar.html" style="color: var(--fuchsia-neon);">Bienestar</a>
+            <a href="testimonios.html">Testimonios</a>
+        </nav>
+        <button class="btn-join open-modal-btn">UNIRSE</button>
+    </header>
+
+    <main style="max-width: 1000px; margin: 40px auto;">
+        
+        <div class="info-card item-bienestar">
+            <h2 class="card-title">🧠 REFUGIO MENTAL PARA CREADORES VISUALES</h2>
+            <p style="font-size: 1.2rem; line-height: 1.6; margin-bottom: 20px;">Diseñar, ilustrar y conceptualizar quema glucosa y agota el alma de forma real. Aquí validamos tus baches emocionales sin discursos de positivismo tóxico corporativo.</p>
+            <div class="mini-box-badge" style="border-radius: 12px; display: inline-block;">SÍNDROME DEL IMPOSTOR</div>
+        </div>
+
+        <div class="split-grid" style="margin-bottom: 30px;">
+            <div class="info-card" style="background: #fff;">
+                <h3 style="color: var(--fuchsia-neon); margin-bottom: 10px;">🔥 El Burnout del Freelance</h3>
+                <p style="font-size: 0.95rem; line-height: 1.5;">Cuando trabajas bajo presión comercial, tu identidad como creador se fusiona con tus métricas de entrega. Si tu portafolio no avanza o tu cliente rechaza tu propuesta estética, sientes que tú no vales nada. <strong>Error. Tu arte es lo que haces, no lo que eres.</strong></p>
+            </div>
+            <div class="info-card" style="background: var(--pure-black); color: #fff;">
+                <h3 style="color: var(--acid-lime); margin-bottom: 10px;">🛑 Checklist de Descompresión</h3>
+                <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 0.9rem;">
+                    <li>✔ ¿Has tomado agua pura en las últimas 3 horas?</li>
+                    <li>✔ ¿Estiraste tus muñecas y zona lumbar hoy?</li>
+                    <li>✔ ¿Dormiste más de 6 horas o solo procesaste cafeína?</li>
+                    <li>✔ ¿Le dijiste que NO a un cliente abusivo esta semana?</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="info-card" style="background: var(--fuchsia-soft); text-align: center; padding: 40px 20px;">
+            <h2 class="footer-title" style="color: #000; font-size: 1.8rem; margin-bottom: 15px;">¿NECESITAS HABLAR CON ALGUIEN QUE TE ENTIENDA?</h2>
+            <p style="max-width: 700px; margin: 0 auto 25px auto;">Estamos consolidando una red de psicólogos clínicos especializados en arteterapia y manejo del estrés laboral en industrias creativas.</p>
+            <button class="btn-primary open-modal-btn" style="background: #000; color: #fff;">RESERVAR ENTRADA AL CÍRCULO SEGURO 🔒</button>
+        </div>
+
+    </main>
+
+    <div id="register-modal" class="modal-overlay"><div class="modal-content"><button class="close-modal-btn">&times;</button><h2 class="modal-title">CREA TU CUENTA</h2><form id="modal-form" class="interactive-form"><div class="form-group"><label>Nombre Artístico</label><input type="text" required id="modal-name"></div><div class="form-group"><label>Correo</label><input type="email" required></div><button type="submit" class="btn-primary modal-submit-btn">INGRESAR AL REFUGIO 🚀</button></form></div></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

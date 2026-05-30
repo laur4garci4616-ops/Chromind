@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muro Comunitario - CHROMIND</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo" onclick="location.href='index.html'" style="cursor:pointer;">CHROMIND</div>
+        <nav class="nav-links">
+            <a href="index.html">Inicio</a>
+            <a href="inspiracion.html">Inspiración</a>
+            <a href="consejos.html">Consejos</a>
+            <a href="bienestar.html">Bienestar</a>
+            <a href="testimonios.html" style="color: var(--fuchsia-neon);">Testimonios</a>
+        </nav>
+        <button class="btn-join open-modal-btn">UNIRSE</button>
+    </header>
+
+    <main style="max-width: 1200px; margin: 40px auto;">
+        
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2 class="section-title" style="transform: rotate(1deg);">EL MURO DE LA CATARSIS CREATIVA</h2>
+            <p style="font-size: 1.1rem; margin-top: 10px;">La prueba viviente de que no estás solo en el caos mental del diseño.</p>
+        </div>
+
+        <section class="split-grid" style="grid-template-columns: 1.2fr 0.8fr;">
+            
+            <div class="info-card item-testimonios" style="max-height: 600px; overflow-y: auto;">
+                <h3 class="card-title" style="color: var(--acid-lime); border-color: var(--acid-lime);">HISTORIAL DE ACCIDENTES FELICES</h3>
+                
+                <div id="testimonials-container" class="testimonials-wrapper">
+                    <div class="testimonial-box">
+                        <p class="quote">"Me obsesioné tanto con una entrega de identidad de marca que odié ilustrar por un mes entero. Entrar al espacio colaborativo de Chromind y pintar sin reglas me salvó la vida artística."</p>
+                        <span class="author">— @komori_design</span>
+                    </div>
+                    <div class="testimonial-box">
+                        <p class="quote">"Estuve tres meses paralizado frente a la tableta gráfica. Los desafíos diarios sin pretensiones de esta app me devolvieron las ganas brutales de equivocarme."</p>
+                        <span class="author">— @k_nocturna</span>
+                    </div>
+                    <div class="testimonial-box">
+                        <p class="quote">"La sección de paletas de color ácidas me hizo salir de mis grises corporativos aburridos de siempre. ¡Brutal diseño web punk!"</p>
+                        <span class="author">— @acid_spider</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-card item-dejar-testimonio">
+                <h2 class="card-title">DEJA TU MANIFIESTO</h2>
+                <p style="font-size: 0.85rem; margin-bottom: 15px; color: #444;">Tu aporte aparecerá instantáneamente en el bloque izquierdo de la pantalla de forma dinámica.</p>
+                
+                <form id="testimonial-form" class="interactive-form">
+                    <div class="form-group">
+                        <label for="user-handle">Tu Firma Artística / Redes</label>
+                        <input type="text" id="user-handle" placeholder="Ej. @tu_marca" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="user-msg">Tu Mensaje de Liberación</label>
+                        <textarea id="user-msg" rows="5" placeholder="¿Cómo destruiste las barreras del bloqueo hoy con nosotros? Cuéntale al mundo..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit-form" style="background: var(--fuchsia-neon); color: #fff;">GRAFFITEAR MI RESEÑA 🖍🔥</button>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <div id="register-modal" class="modal-overlay"><div class="modal-content"><button class="close-modal-btn">&times;</button><h2 class="modal-title">CREA TU CUENTA</h2><form id="modal-form" class="interactive-form"><div class="form-group"><label>Nombre Artístico</label><input type="text" required id="modal-name"></div><div class="form-group"><label>Correo</label><input type="email" required></div><button type="submit" class="btn-primary modal-submit-btn">INGRESAR AL REFUGIO 🚀</button></form></div></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
